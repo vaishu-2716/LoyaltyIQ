@@ -86,11 +86,17 @@ Then open Power BI and follow [the dashboard guide](docs/powerbi_dashboard_guide
 
 ## Dashboard
 
-*Screenshots go here once the dashboard is built:*
+**Program Overview**
+![Program Overview](dashboard/page1_overview.png)
 
-<!-- ![Overview](dashboard/page1_overview.png) -->
-<!-- ![Retention Risk](dashboard/page3_retention_risk.png) -->
+**Customer Segments**
+![Customer Segments](dashboard/page2_segments.png)
 
+**Retention Risk – Win-Back Target List**
+![Retention Risk](dashboard/page3_retention_risk.png)
+
+**Rewards & Redemption**
+![Rewards](dashboard/page4_rewards.png)
 ---
 
 **Author:** Vaishnavi Varma · [LinkedIn](https://www.linkedin.com/in/vaishnavi-varma-705472283) · [GitHub](https://github.com/vaishu-2716)
