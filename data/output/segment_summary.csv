@@ -1,0 +1,9 @@
+segment,customers,pct_customers,total_revenue,pct_revenue,avg_lifetime_spend,avg_orders,avg_recency_days,redemption_rate_pct,unredeemed_points
+At Risk,296,10.3,4605671.0,3.7,15560.0,6.1,145.0,0.0,45164
+Cannot Lose Them,194,6.7,14166790.0,11.4,73025.0,22.5,167.0,45.9,75491
+Champions,748,25.9,78005896.0,63.0,104286.0,32.4,10.0,65.2,266911
+Lost,665,23.0,2349738.0,1.9,3533.0,1.8,409.0,0.0,22909
+Loyal Customers,212,7.3,12697673.0,10.3,59895.0,21.4,46.0,37.3,78171
+Need Attention,365,12.6,5203924.0,4.2,14257.0,6.1,50.0,0.0,50941
+New Customers,36,1.2,84928.0,0.1,2359.0,1.0,13.0,0.0,828
+Potential Loyalists,370,12.8,6650866.0,5.4,17975.0,7.1,12.0,0.0,65176

@@ -1,0 +1,430 @@
+customer_id,segment,tier,city,preferred_channel,frequency,monetary,spend_last_12m,recency_days,avg_days_between_purchases,times_normal_gap,points_balance,value_band
+C00862,Cannot Lose Them,Silver,Chennai,Mobile App,18,66826.23,11462.28,240,20.6,11.7,161,High
+C02336,At Risk,Silver,Delhi,Mobile App,7,19558.17,19558.17,238,16.0,14.9,192,Medium
+C01036,Cannot Lose Them,Silver,Bengaluru,Mobile App,21,84331.32,16686.08,238,18.5,12.9,332,High
+C00186,At Risk,Silver,Bengaluru,Mobile App,4,13615.77,3661.23,237,48.3,4.9,133,Low
+C01884,At Risk,Silver,Mumbai,Website,12,26178.81,22365.6,237,16.0,14.8,257,Medium
+C02132,At Risk,Gold,Pune,In-Store,6,31005.91,31005.91,235,13.0,18.1,307,Medium
+C00122,At Risk,Gold,Kolkata,In-Store,9,42780.2,37798.46,235,24.5,9.6,424,High
+C01823,At Risk,Silver,Mumbai,Mobile App,4,10971.96,5515.0,234,63.3,3.7,107,Low
+C01308,Cannot Lose Them,Silver,Delhi,Mobile App,15,36034.5,24670.7,233,12.4,18.8,353,Medium
+C01022,Cannot Lose Them,Silver,Kolkata,In-Store,22,56707.64,7426.48,233,20.0,11.7,54,High
+C02232,At Risk,Silver,Bengaluru,Mobile App,9,19573.61,17881.78,232,18.6,12.5,190,Medium
+C01788,Cannot Lose Them,Silver,Chennai,Mobile App,20,61785.79,17780.11,232,19.2,12.1,605,High
+C00065,At Risk,Silver,Mumbai,In-Store,7,9168.29,5107.99,231,49.5,4.7,89,Low
+C02021,Cannot Lose Them,Gold,Ahmedabad,Mobile App,14,43555.23,25027.25,231,13.7,16.9,428,High
+C01797,At Risk,Silver,Mumbai,In-Store,5,8156.56,3538.3,230,73.5,3.1,79,Low
+C02733,At Risk,Silver,Hyderabad,In-Store,6,9735.27,5318.99,230,49.8,4.6,94,Low
+C02739,At Risk,Gold,Bengaluru,Website,11,40957.27,37112.63,229,13.8,16.6,406,High
+C01056,Cannot Lose Them,Gold,Chennai,Mobile App,25,76545.52,32016.84,229,16.7,13.7,255,High
+C01299,Cannot Lose Them,Gold,Hyderabad,Website,13,38571.59,31996.07,228,16.4,13.9,381,Medium
+C00637,At Risk,Silver,Hyderabad,In-Store,9,43361.36,12402.35,226,25.6,8.8,429,High
+C00492,Cannot Lose Them,Silver,Pune,In-Store,20,40873.97,17995.55,226,15.9,14.2,399,High
+C00534,Cannot Lose Them,Gold,Hyderabad,Website,25,56163.13,38237.47,226,10.7,21.1,550,High
+C02430,At Risk,Silver,Hyderabad,In-Store,4,10258.8,10258.8,225,17.3,13.0,100,Low
+C02835,At Risk,Gold,Bengaluru,Mobile App,10,26528.36,26528.36,224,15.1,14.8,261,Medium
+C00421,Cannot Lose Them,Silver,Bengaluru,In-Store,25,84848.42,19921.2,221,18.3,12.1,336,High
+C01603,Cannot Lose Them,Gold,Mumbai,Mobile App,30,106070.06,26498.75,221,14.7,15.0,546,High
+C02679,At Risk,Silver,Mumbai,Mobile App,7,20366.95,20366.95,219,20.3,10.8,201,Medium
+C02200,Cannot Lose Them,Platinum,Delhi,Mobile App,17,66424.05,66424.05,218,8.3,26.3,656,High
+C02004,Cannot Lose Them,Gold,Delhi,Website,30,92372.91,51156.87,218,13.1,16.6,409,High
+C00641,Cannot Lose Them,Gold,Ahmedabad,Mobile App,22,70705.27,25806.39,217,15.4,14.1,698,High
+C00983,Cannot Lose Them,Gold,Hyderabad,Mobile App,33,109039.41,51396.88,217,12.7,17.1,1072,High
+C01421,Cannot Lose Them,Silver,Ahmedabad,In-Store,28,79097.89,21296.51,216,13.8,15.7,276,High
+C02654,At Risk,Gold,Chennai,In-Store,8,28929.99,28929.99,214,21.6,9.9,285,Medium
+C02906,Cannot Lose Them,Gold,Delhi,In-Store,19,52860.98,25560.6,214,18.6,11.5,19,High
+C01777,Cannot Lose Them,Silver,Pune,In-Store,17,53086.1,23353.83,213,18.5,11.5,522,High
+C00565,At Risk,Silver,Ahmedabad,Website,4,10234.25,10234.25,211,32.3,6.5,100,Low
+C01719,At Risk,Silver,Kolkata,Mobile App,4,10252.85,10252.85,210,4.7,44.7,101,Low
+C00861,At Risk,Silver,Chennai,Website,4,19482.09,19482.09,210,7.0,30.0,193,Medium
+C01751,Cannot Lose Them,Silver,Pune,In-Store,15,45929.15,21716.56,210,19.3,10.9,450,High
+C02593,Cannot Lose Them,Gold,Kolkata,In-Store,16,46995.99,33218.21,210,15.5,13.5,462,High
+C00331,Cannot Lose Them,Gold,Bengaluru,In-Store,25,78736.79,27440.64,210,17.6,11.9,274,High
+C00368,Cannot Lose Them,Gold,Bengaluru,Mobile App,34,117644.44,42157.9,210,13.5,15.6,659,High
+C02019,At Risk,Silver,Ahmedabad,Mobile App,4,5894.26,3241.58,209,78.3,2.7,56,Low
+C02457,At Risk,Silver,Chennai,In-Store,8,23593.36,9933.33,209,47.9,4.4,233,Medium
+C01200,Cannot Lose Them,Gold,Bengaluru,Website,12,46357.68,41281.02,209,15.0,13.9,458,High
+C01462,At Risk,Silver,Kolkata,In-Store,5,6351.62,5078.89,208,60.0,3.5,62,Low
+C00117,Cannot Lose Them,Gold,Mumbai,In-Store,14,70291.18,39514.75,208,24.7,8.4,697,High
+C02979,At Risk,Gold,Chennai,Mobile App,10,35953.87,35953.87,207,8.7,23.8,353,Medium
+C02564,At Risk,Silver,Chennai,Website,6,8978.55,5192.12,206,78.0,2.6,87,Low
+C01147,Cannot Lose Them,Gold,Kolkata,In-Store,21,69971.69,34707.93,206,15.4,13.4,190,High
+C02609,At Risk,Silver,Bengaluru,Mobile App,5,13339.21,13339.21,204,23.3,8.8,131,Low
+C02112,At Risk,Silver,Pune,In-Store,6,8516.25,4477.99,204,53.0,3.8,83,Low
+C01469,At Risk,Silver,Mumbai,Website,4,11681.05,11681.05,203,14.3,14.2,115,Low
+C02437,At Risk,Silver,Hyderabad,In-Store,5,14328.47,13016.62,203,40.8,5.0,142,Low
+C02793,At Risk,Gold,Chennai,Mobile App,5,27316.28,27316.28,203,3.3,61.5,270,Medium
+C01292,At Risk,Silver,Mumbai,Mobile App,9,26583.02,24069.2,203,34.4,5.9,262,Medium
+C02752,At Risk,Silver,Bengaluru,In-Store,7,22861.28,20637.7,202,27.7,7.3,224,Medium
+C00360,At Risk,Silver,Bengaluru,Mobile App,6,7130.64,6208.23,200,35.6,5.6,69,Low
+C01633,Cannot Lose Them,Gold,Chennai,In-Store,13,39194.6,35366.79,200,15.2,13.2,385,Medium
+C00156,Cannot Lose Them,Gold,Ahmedabad,Mobile App,24,81759.0,42147.77,200,16.6,12.0,308,High
+C02380,Cannot Lose Them,Platinum,Delhi,In-Store,32,122084.66,89617.21,200,7.7,26.0,706,High
+C02813,Cannot Lose Them,Gold,Bengaluru,Mobile App,25,78665.77,53359.86,199,11.9,16.7,275,High
+C00275,At Risk,Silver,Mumbai,In-Store,4,10049.59,10049.59,198,11.3,17.5,99,Low
+C01113,At Risk,Silver,Mumbai,Mobile App,8,17188.38,9791.15,198,56.3,3.5,168,Medium
+C00189,At Risk,Silver,Kolkata,Mobile App,9,21406.52,21406.52,198,7.9,25.1,209,Medium
+C02309,At Risk,Silver,Bengaluru,Website,7,10538.19,6569.66,197,41.5,4.7,102,Low
+C00087,Cannot Lose Them,Gold,Mumbai,Mobile App,23,70015.6,33011.7,197,18.3,10.8,190,High
+C01207,At Risk,Silver,Hyderabad,In-Store,7,15396.44,4518.53,196,76.8,2.6,152,Medium
+C02106,At Risk,Silver,Mumbai,Website,8,13618.43,13618.43,196,20.1,9.8,133,Low
+C02786,Cannot Lose Them,Gold,Hyderabad,Website,23,70732.46,32210.28,196,20.0,9.8,698,High
+C02857,At Risk,Gold,Mumbai,Mobile App,10,38656.4,38656.4,195,13.7,14.2,382,Medium
+C01458,Cannot Lose Them,Silver,Pune,In-Store,14,33995.91,13190.83,195,32.8,5.9,334,Medium
+C00597,Cannot Lose Them,Gold,Mumbai,Website,34,103449.41,44286.81,195,14.0,13.9,18,High
+C01507,Cannot Lose Them,Silver,Ahmedabad,Mobile App,19,49737.62,19017.98,194,17.2,11.3,488,High
+C02316,At Risk,Silver,Chennai,In-Store,4,10920.17,10920.17,193,34.0,5.7,107,Low
+C01988,Cannot Lose Them,Gold,Delhi,In-Store,13,31738.91,31738.91,193,8.3,23.3,311,Medium
+C01042,Cannot Lose Them,Gold,Ahmedabad,Mobile App,12,36901.33,36901.33,192,14.0,13.7,363,Medium
+C02207,Cannot Lose Them,Gold,Bengaluru,Website,33,104046.54,45577.42,192,13.9,13.8,1024,High
+C02562,Cannot Lose Them,Gold,Hyderabad,Website,20,61254.66,36107.72,191,19.9,9.6,101,High
+C02768,Cannot Lose Them,Gold,Delhi,Mobile App,21,70655.15,29330.89,191,21.1,9.1,698,High
+C01242,At Risk,Silver,Hyderabad,In-Store,7,13181.56,13181.56,190,20.2,9.4,128,Low
+C02997,Cannot Lose Them,Gold,Hyderabad,Mobile App,18,55396.32,32043.32,190,20.4,9.3,544,High
+C02235,Cannot Lose Them,Gold,Bengaluru,In-Store,26,72795.88,25784.84,190,13.7,13.9,218,High
+C02665,At Risk,Silver,Delhi,Mobile App,6,17990.63,9757.09,189,85.0,2.2,177,Medium
+C02261,Cannot Lose Them,Silver,Ahmedabad,In-Store,13,30530.61,19500.78,189,19.5,9.7,300,Medium
+C02453,At Risk,Silver,Hyderabad,Mobile App,11,23510.86,23510.86,188,9.5,19.8,230,Medium
+C01804,Cannot Lose Them,Gold,Hyderabad,Mobile App,28,92047.51,40941.27,187,13.3,14.1,408,High
+C00617,Cannot Lose Them,Gold,Hyderabad,Mobile App,18,62162.07,55048.2,185,12.2,15.2,113,High
+C00106,Cannot Lose Them,Gold,Bengaluru,In-Store,19,84088.66,46226.54,184,14.7,12.5,832,High
+C00338,Cannot Lose Them,Gold,Chennai,Mobile App,23,60769.77,29151.76,184,15.1,12.2,598,High
+C02680,At Risk,Silver,Hyderabad,Website,7,20590.26,20590.26,183,20.5,8.9,203,Medium
+C01257,At Risk,Silver,Delhi,Mobile App,5,11749.54,11749.54,182,32.5,5.6,115,Low
+C00256,At Risk,Silver,Delhi,Mobile App,7,23602.61,23602.61,181,18.3,9.9,232,Medium
+C01634,Cannot Lose Them,Gold,Mumbai,In-Store,13,28589.08,27188.44,181,15.9,11.4,279,Medium
+C01932,At Risk,Silver,Hyderabad,Website,8,18893.14,15397.13,180,62.6,2.9,185,Medium
+C02569,Cannot Lose Them,Gold,Hyderabad,Mobile App,22,66765.36,25509.99,180,15.3,11.8,157,High
+C00433,Cannot Lose Them,Gold,Ahmedabad,Mobile App,23,64437.11,33258.02,180,15.0,12.0,629,High
+C00054,Cannot Lose Them,Gold,Bengaluru,Mobile App,31,118744.37,33039.95,180,15.2,11.8,171,High
+C00461,At Risk,Silver,Delhi,Mobile App,7,11291.55,1960.98,178,69.5,2.6,109,Low
+C01931,Cannot Lose Them,Gold,Chennai,In-Store,15,56175.75,28809.04,178,22.5,7.9,55,High
+C01176,Cannot Lose Them,Platinum,Pune,In-Store,40,143352.4,60983.47,178,11.1,16.0,913,High
+C00992,At Risk,Silver,Mumbai,In-Store,6,22032.65,22032.65,177,20.4,8.7,217,Medium
+C02726,Cannot Lose Them,Gold,Mumbai,In-Store,22,61692.19,37985.33,177,21.9,8.1,108,High
+C01316,Cannot Lose Them,Gold,Chennai,In-Store,24,84208.2,41433.34,177,14.4,12.3,329,High
+C02799,Cannot Lose Them,Gold,Mumbai,Mobile App,12,35897.53,35897.53,176,16.4,10.7,352,Medium
+C01025,Cannot Lose Them,Silver,Hyderabad,Mobile App,20,44686.32,17650.21,176,20.0,8.8,437,High
+C02435,Cannot Lose Them,Gold,Chennai,Website,25,78853.01,43600.72,176,15.5,11.4,277,High
+C02924,At Risk,Silver,Pune,Mobile App,7,24729.01,24729.01,175,24.7,7.1,243,Medium
+C00055,At Risk,Gold,Chennai,Mobile App,9,39260.54,36047.31,175,25.5,6.9,389,Medium
+C01640,At Risk,Silver,Bengaluru,Mobile App,11,36717.32,18878.84,174,35.4,4.9,362,Medium
+C02642,Cannot Lose Them,Gold,Bengaluru,In-Store,14,40252.9,36428.13,174,16.3,10.7,397,High
+C02533,Cannot Lose Them,Gold,Hyderabad,Mobile App,24,83831.56,49091.19,174,9.7,17.9,326,High
+C00040,Cannot Lose Them,Gold,Mumbai,Mobile App,25,71799.79,47507.72,174,18.5,9.4,205,High
+C00761,At Risk,Gold,Hyderabad,Website,10,26358.91,26358.91,172,18.3,9.4,259,Medium
+C02010,At Risk,Gold,Hyderabad,In-Store,11,30164.39,30164.39,172,12.6,13.7,297,Medium
+C01377,Cannot Lose Them,Gold,Chennai,Mobile App,35,110308.38,42145.04,172,13.1,13.1,84,High
+C02089,Cannot Lose Them,Gold,Bengaluru,In-Store,20,58233.01,29034.81,171,19.7,8.7,573,High
+C01880,At Risk,Silver,Bengaluru,In-Store,6,11337.87,7635.92,170,66.2,2.6,111,Low
+C02671,At Risk,Silver,Chennai,Mobile App,9,19040.06,11088.48,169,34.6,4.9,184,Medium
+C01234,Cannot Lose Them,Gold,Delhi,Website,15,51013.11,51013.11,169,13.3,12.7,1,High
+C02978,Cannot Lose Them,Gold,Mumbai,Mobile App,30,91777.53,37452.46,169,15.5,10.9,404,High
+C02775,Cannot Lose Them,Gold,Hyderabad,In-Store,35,116352.92,35573.6,169,12.6,13.4,147,High
+C01683,At Risk,Silver,Delhi,Mobile App,10,23174.4,23174.4,168,9.2,18.3,226,Medium
+C01219,Cannot Lose Them,Gold,Chennai,Mobile App,13,57333.58,55523.5,168,16.8,10.0,67,High
+C00333,Cannot Lose Them,Gold,Pune,Mobile App,20,53464.71,25028.36,168,15.8,10.6,524,High
+C01967,Cannot Lose Them,Platinum,Kolkata,In-Store,22,88674.02,74352.66,168,12.9,13.0,373,High
+C02426,Cannot Lose Them,Silver,Hyderabad,Mobile App,23,89639.97,22122.32,168,22.1,7.6,385,High
+C02438,Cannot Lose Them,Gold,Bengaluru,In-Store,19,60531.01,52800.41,167,13.9,12.0,99,High
+C01466,Cannot Lose Them,Gold,Kolkata,Website,27,97867.67,48180.9,167,16.4,10.2,466,High
+C01174,Cannot Lose Them,Platinum,Chennai,Mobile App,35,139154.65,60621.62,167,10.5,15.9,373,High
+C02928,At Risk,Silver,Kolkata,Mobile App,7,9313.24,5578.27,166,71.3,2.3,91,Low
+C00656,At Risk,Silver,Ahmedabad,Website,7,23629.46,23629.46,166,21.7,7.6,233,Medium
+C02862,At Risk,Silver,Kolkata,In-Store,9,18485.49,6859.24,166,61.4,2.7,182,Medium
+C00118,Cannot Lose Them,Silver,Hyderabad,Mobile App,25,80786.2,20682.03,166,20.9,7.9,794,High
+C00500,At Risk,Silver,Hyderabad,Website,4,5965.73,5965.73,165,46.0,3.6,58,Low
+C01500,At Risk,Gold,Hyderabad,Mobile App,9,32885.58,32885.58,165,18.1,9.1,325,Medium
+C01044,Cannot Lose Them,Gold,Pune,In-Store,26,74777.42,29325.21,165,17.0,9.7,234,High
+C01897,Cannot Lose Them,Gold,Mumbai,Mobile App,20,66285.18,38705.94,164,17.7,9.3,153,High
+C01224,At Risk,Gold,Mumbai,Mobile App,10,30748.14,30748.14,163,11.2,14.6,302,Medium
+C01559,At Risk,Gold,Chennai,Mobile App,10,43754.19,43754.19,163,12.7,12.8,431,High
+C01528,At Risk,Silver,Bengaluru,Mobile App,11,27151.89,11051.01,163,47.8,3.4,265,Medium
+C02273,Cannot Lose Them,Gold,Hyderabad,Website,12,48573.14,46812.23,163,19.8,8.2,479,High
+C01387,Cannot Lose Them,Platinum,Mumbai,In-Store,29,126115.05,75208.29,163,14.9,10.9,245,High
+C01694,Cannot Lose Them,Gold,Mumbai,In-Store,35,125841.82,34889.87,163,13.2,12.3,240,High
+C00387,Cannot Lose Them,Gold,Mumbai,In-Store,23,74547.84,41877.59,162,16.0,10.1,234,High
+C01582,At Risk,Silver,Hyderabad,Mobile App,9,35342.02,15007.66,161,54.4,3.0,351,Medium
+C02836,Cannot Lose Them,Gold,Mumbai,In-Store,22,91380.81,52920.54,161,14.5,11.1,402,High
+C02440,At Risk,Silver,Hyderabad,Mobile App,4,18314.64,18314.64,160,16.3,9.8,181,Medium
+C01973,At Risk,Silver,Pune,Website,7,18099.64,18099.64,159,18.8,8.5,178,Medium
+C00920,At Risk,Silver,Hyderabad,In-Store,9,14424.88,6189.48,159,53.1,3.0,139,Low
+C02473,Cannot Lose Them,Platinum,Bengaluru,Website,24,102135.17,62149.99,159,16.3,9.8,9,High
+C00102,Cannot Lose Them,Gold,Chennai,Mobile App,26,107854.54,44242.73,159,18.1,8.8,66,High
+C00706,At Risk,Silver,Bengaluru,In-Store,4,7072.66,7072.66,158,35.0,4.5,69,Low
+C01422,At Risk,Silver,Chennai,Mobile App,10,22914.04,12485.3,158,29.3,5.4,225,Medium
+C02627,At Risk,Silver,Mumbai,Mobile App,8,11539.76,6780.41,157,70.7,2.2,112,Low
+C00159,Cannot Lose Them,Gold,Bengaluru,Mobile App,22,60971.26,38240.5,156,17.6,8.9,99,High
+C00638,At Risk,Silver,Mumbai,In-Store,5,14793.5,14793.5,155,24.0,6.5,146,Low
+C00223,At Risk,Gold,Hyderabad,Mobile App,11,33709.43,25323.17,155,25.3,6.1,332,Medium
+C00531,Cannot Lose Them,Gold,Hyderabad,Mobile App,19,58349.93,49791.03,155,19.1,8.1,75,High
+C00049,Cannot Lose Them,Gold,Bengaluru,In-Store,16,44447.78,44447.78,154,10.9,14.1,437,High
+C02389,At Risk,Silver,Hyderabad,In-Store,5,12784.76,12784.76,153,11.0,13.9,126,Low
+C00180,At Risk,Gold,Pune,Mobile App,10,29847.55,29847.55,153,22.4,6.8,293,Medium
+C01538,Cannot Lose Them,Silver,Hyderabad,Mobile App,17,53510.47,21956.13,153,26.3,5.8,528,High
+C00439,Cannot Lose Them,Gold,Pune,Mobile App,20,71784.08,27902.26,153,23.0,6.7,206,High
+C00211,Cannot Lose Them,Gold,Kolkata,In-Store,25,75189.25,51734.11,153,12.9,11.9,239,High
+C01011,Cannot Lose Them,Gold,Delhi,Mobile App,27,82244.6,44180.2,153,15.7,9.7,310,High
+C02269,At Risk,Silver,Hyderabad,Mobile App,5,14855.52,14855.52,152,40.0,3.8,145,Low
+C00745,At Risk,Silver,Mumbai,Mobile App,7,13555.33,12842.31,152,47.8,3.2,132,Low
+C01965,At Risk,Silver,Mumbai,In-Store,5,14097.13,14097.13,151,17.5,8.6,139,Low
+C00274,At Risk,Silver,Hyderabad,Mobile App,5,18892.36,17113.65,150,63.5,2.4,186,Medium
+C00755,At Risk,Silver,Mumbai,Mobile App,11,26675.29,20978.87,150,23.1,6.5,262,Medium
+C02415,Cannot Lose Them,Silver,Hyderabad,Website,17,41246.8,19244.78,149,25.7,5.8,404,High
+C01928,Cannot Lose Them,Gold,Pune,Mobile App,24,75294.85,49948.36,149,14.3,10.4,241,High
+C00148,At Risk,Gold,Delhi,Mobile App,9,29016.29,29016.29,147,24.8,5.9,287,Medium
+C01733,At Risk,Silver,Kolkata,Website,12,30252.03,16916.54,147,33.0,4.5,297,Medium
+C02556,Cannot Lose Them,Platinum,Mumbai,In-Store,24,94710.3,61651.85,146,16.1,9.1,435,High
+C02300,Cannot Lose Them,Gold,Mumbai,Website,12,38851.54,27439.66,145,22.1,6.6,382,Medium
+C00081,Cannot Lose Them,Gold,Kolkata,Mobile App,30,81345.3,48862.03,145,13.4,10.8,802,High
+C01747,Cannot Lose Them,Gold,Bengaluru,Mobile App,30,98318.47,54609.87,145,15.4,9.4,466,High
+C00518,Cannot Lose Them,Gold,Ahmedabad,Mobile App,36,114722.77,54914.8,144,14.5,9.9,1129,High
+C01596,Cannot Lose Them,Gold,Mumbai,In-Store,17,38048.83,27009.0,143,23.4,6.1,373,Medium
+C01748,At Risk,Silver,Pune,Mobile App,5,10577.52,8025.44,142,64.0,2.2,104,Low
+C01129,At Risk,Gold,Chennai,Mobile App,9,33737.46,31566.72,142,29.6,4.8,332,Medium
+C01493,Cannot Lose Them,Silver,Delhi,Mobile App,21,54377.71,20922.55,142,19.3,7.4,533,High
+C01935,Cannot Lose Them,Gold,Pune,Mobile App,26,67928.75,36565.89,142,13.6,10.4,169,High
+C01918,Cannot Lose Them,Gold,Hyderabad,Mobile App,13,67151.99,41923.61,141,35.2,4.0,163,High
+C00848,Cannot Lose Them,Gold,Delhi,In-Store,17,58485.09,37978.95,141,25.6,5.5,574,High
+C02826,Cannot Lose Them,Gold,Pune,Mobile App,25,66130.61,25597.1,141,19.7,7.2,149,High
+C00890,Cannot Lose Them,Platinum,Chennai,In-Store,40,176988.74,97543.32,141,11.8,11.9,748,High
+C02822,Cannot Lose Them,Platinum,Hyderabad,Website,33,119936.46,65939.0,140,16.4,8.5,183,High
+C00601,At Risk,Silver,Bengaluru,In-Store,10,20020.78,7276.29,139,53.8,2.6,195,Medium
+C02400,At Risk,Silver,Bengaluru,Mobile App,5,14160.89,14160.89,138,52.0,2.7,139,Low
+C00466,At Risk,Gold,Chennai,Mobile App,9,28787.75,28787.75,138,21.3,6.5,284,Medium
+C00380,Cannot Lose Them,Gold,Bengaluru,Mobile App,14,31648.09,31648.09,138,14.5,9.5,309,Medium
+C02280,Cannot Lose Them,Silver,Pune,Website,18,47251.51,23596.05,138,29.5,4.7,462,High
+C02602,Cannot Lose Them,Platinum,Bengaluru,Mobile App,35,145829.94,102669.2,138,11.2,12.3,441,High
+C00804,At Risk,Silver,Kolkata,In-Store,12,26295.59,10241.34,137,48.1,2.8,256,Medium
+C02428,Cannot Lose Them,Gold,Ahmedabad,In-Store,21,63487.88,43816.56,137,15.8,8.7,625,High
+C02085,Cannot Lose Them,Platinum,Mumbai,Mobile App,44,147441.09,60237.88,137,11.2,12.2,450,High
+C00736,At Risk,Silver,Bengaluru,In-Store,4,10518.45,10518.45,136,16.7,8.1,103,Low
+C02098,At Risk,Silver,Mumbai,Website,5,7105.4,3989.0,136,67.8,2.0,70,Low
+C00158,At Risk,Gold,Pune,In-Store,10,43314.3,43314.3,136,21.3,6.4,429,High
+C01343,At Risk,Silver,Bengaluru,Mobile App,11,23435.3,14970.86,136,37.4,3.6,230,Medium
+C02366,Cannot Lose Them,Gold,Pune,Mobile App,12,40512.35,40512.35,136,17.4,7.8,398,High
+C02577,Cannot Lose Them,Gold,Bengaluru,In-Store,18,50150.65,45499.42,136,14.4,9.4,493,High
+C02302,Cannot Lose Them,Gold,Chennai,Mobile App,29,86437.71,28270.28,136,17.4,7.8,351,High
+C01077,At Risk,Silver,Kolkata,Mobile App,12,31047.3,18770.83,135,34.1,4.0,305,Medium
+C01626,Cannot Lose Them,Gold,Mumbai,Mobile App,18,63778.6,59394.43,135,15.2,8.9,127,High
+C00609,Cannot Lose Them,Silver,Mumbai,In-Store,17,36461.0,24712.07,134,18.9,7.1,356,Medium
+C02227,At Risk,Silver,Delhi,Mobile App,7,19084.17,19084.17,133,10.0,13.3,187,Medium
+C01548,At Risk,Gold,Hyderabad,In-Store,12,32636.23,32636.23,133,17.1,7.8,322,Medium
+C02253,At Risk,Silver,Bengaluru,In-Store,5,15069.87,15069.87,132,32.8,4.0,149,Medium
+C02000,At Risk,Silver,Hyderabad,Website,6,9895.35,6699.87,132,55.4,2.4,95,Low
+C00933,At Risk,Silver,Chennai,Mobile App,6,20619.73,20619.73,132,18.8,7.0,203,Medium
+C02550,At Risk,Silver,Ahmedabad,Mobile App,11,17341.07,10371.31,132,35.9,3.7,168,Medium
+C01892,Cannot Lose Them,Gold,Kolkata,Mobile App,29,98409.34,39391.07,132,18.9,7.0,468,High
+C00801,At Risk,Silver,Bengaluru,In-Store,4,13558.23,13558.23,131,33.3,3.9,134,Low
+C01201,At Risk,Silver,Delhi,Mobile App,6,11170.31,9005.05,131,49.8,2.6,109,Low
+C00796,At Risk,Silver,Mumbai,In-Store,11,31626.76,22799.79,131,33.4,3.9,311,Medium
+C02208,At Risk,Silver,Hyderabad,Mobile App,12,27972.68,17533.74,131,40.4,3.2,273,Medium
+C02843,At Risk,Silver,Mumbai,Website,10,26356.86,18997.14,130,59.1,2.2,258,Medium
+C00799,At Risk,Gold,Hyderabad,In-Store,10,29152.39,29152.39,130,18.9,6.9,288,Medium
+C01190,At Risk,Gold,Kolkata,Mobile App,8,29374.65,29374.65,129,13.3,9.7,289,Medium
+C02363,At Risk,Silver,Delhi,Website,8,16885.3,9296.49,128,53.9,2.4,164,Medium
+C00699,At Risk,Gold,Mumbai,Website,12,29304.66,29304.66,127,7.8,16.3,287,Medium
+C02859,Cannot Lose Them,Platinum,Chennai,Mobile App,35,114699.96,71283.84,127,12.6,10.1,630,High
+C01794,Cannot Lose Them,Silver,Mumbai,In-Store,22,62983.48,19508.56,125,17.4,7.2,620,High
+C01850,At Risk,Silver,Pune,In-Store,5,14362.28,14362.28,124,7.5,16.5,142,Low
+C00857,At Risk,Gold,Mumbai,Mobile App,11,26218.58,26218.58,124,18.7,6.6,255,Medium
+C02365,Cannot Lose Them,Platinum,Mumbai,In-Store,25,103197.07,62331.53,124,17.9,6.9,520,High
+C01673,At Risk,Silver,Bengaluru,In-Store,4,15448.62,15448.62,123,28.3,4.3,153,Medium
+C02855,At Risk,Silver,Chennai,In-Store,5,21887.15,21887.15,123,27.3,4.5,217,Medium
+C00871,Cannot Lose Them,Gold,Hyderabad,Mobile App,21,63675.54,41454.34,122,23.8,5.1,627,High
+C01359,Cannot Lose Them,Gold,Bengaluru,In-Store,22,67748.27,54366.14,122,13.9,8.8,167,High
+C01213,At Risk,Silver,Mumbai,Website,5,11396.51,11396.51,121,45.3,2.7,112,Low
+C02854,At Risk,Silver,Bengaluru,In-Store,12,23124.0,11052.57,121,39.7,3.0,225,Medium
+C00318,Cannot Lose Them,Gold,Chennai,Mobile App,30,99972.08,46799.44,121,16.4,7.4,483,High
+C00566,Cannot Lose Them,Platinum,Bengaluru,In-Store,34,121859.64,62795.71,121,12.1,10.0,199,High
+C00031,At Risk,Gold,Bengaluru,Mobile App,9,30225.34,30225.34,120,12.3,9.8,298,Medium
+C00251,Cannot Lose Them,Platinum,Kolkata,Mobile App,36,121031.97,63073.11,120,11.1,10.8,195,High
+C02830,Cannot Lose Them,Gold,Hyderabad,In-Store,37,131863.21,55665.51,120,13.8,8.7,297,High
+C01102,At Risk,Silver,Bengaluru,In-Store,6,17368.89,17368.89,119,28.0,4.3,170,Medium
+C01917,Cannot Lose Them,Gold,Hyderabad,Mobile App,18,71657.73,47698.09,119,20.9,5.7,205,High
+C00393,At Risk,Silver,Bengaluru,Mobile App,7,13991.59,12952.66,118,44.2,2.7,137,Low
+C00068,Cannot Lose Them,Silver,Bengaluru,Website,13,37934.83,24647.93,118,42.3,2.8,374,Medium
+C02284,Cannot Lose Them,Gold,Hyderabad,Mobile App,34,115926.56,35912.78,118,16.1,7.3,643,High
+C00674,Cannot Lose Them,Platinum,Delhi,Mobile App,40,135089.13,76364.17,118,13.1,9.0,330,High
+C02292,Cannot Lose Them,Gold,Mumbai,In-Store,26,79908.5,32829.23,117,21.2,5.5,289,High
+C02297,At Risk,Silver,Mumbai,Mobile App,9,22424.27,22424.27,116,15.5,7.5,220,Medium
+C02553,Cannot Lose Them,Gold,Bengaluru,In-Store,20,58669.05,58669.05,116,12.7,9.1,75,High
+C02641,At Risk,Gold,Delhi,Mobile App,8,28572.33,28572.33,114,17.9,6.4,283,Medium
+C01009,Cannot Lose Them,Platinum,Pune,Mobile App,34,122441.48,61897.85,112,16.7,6.7,206,High
+C01705,At Risk,Silver,Hyderabad,Mobile App,6,9912.99,9912.99,111,18.0,6.2,96,Low
+C02240,At Risk,Silver,Hyderabad,In-Store,5,9250.75,9250.75,110,26.8,4.1,90,Low
+C01569,At Risk,Silver,Delhi,Mobile App,9,20936.82,20936.82,110,26.5,4.2,206,Medium
+C00947,Cannot Lose Them,Platinum,Mumbai,Mobile App,36,106026.85,61117.26,110,12.8,8.6,541,High
+C00465,At Risk,Silver,Delhi,In-Store,5,7129.91,7129.91,109,46.8,2.3,69,Low
+C00021,At Risk,Gold,Hyderabad,In-Store,9,27358.58,27358.58,109,22.6,4.8,269,Medium
+C01465,At Risk,Gold,Bengaluru,In-Store,9,31715.92,31715.92,109,12.1,9.0,313,Medium
+C00904,Cannot Lose Them,Silver,Bengaluru,In-Store,13,35642.02,20312.07,109,35.2,3.1,350,Medium
+C01490,At Risk,Silver,Mumbai,Mobile App,7,16129.04,16129.04,108,37.3,2.9,158,Medium
+C01068,Cannot Lose Them,Gold,Chennai,Mobile App,23,73512.02,38811.73,108,20.3,5.3,726,High
+C00612,At Risk,Silver,Hyderabad,In-Store,7,23467.02,23467.02,107,18.8,5.7,231,Medium
+C02466,Cannot Lose Them,Platinum,Pune,Website,27,104534.29,82352.77,107,11.1,9.6,531,High
+C01996,At Risk,Silver,Kolkata,Mobile App,5,16081.69,16081.69,106,10.8,9.8,159,Medium
+C01680,At Risk,Silver,Bengaluru,Mobile App,8,12041.27,10205.85,105,41.1,2.6,116,Low
+C01980,Cannot Lose Them,Gold,Chennai,Mobile App,24,76758.1,49171.18,105,23.0,4.6,254,High
+C00926,Cannot Lose Them,Gold,Mumbai,Mobile App,13,26543.99,26543.99,104,16.2,6.4,259,Medium
+C01503,Cannot Lose Them,Silver,Hyderabad,Website,16,32514.07,14724.16,104,27.5,3.8,317,Medium
+C02761,Cannot Lose Them,Gold,Bengaluru,Mobile App,19,48133.79,37728.01,104,16.4,6.3,474,High
+C00462,Cannot Lose Them,Silver,Mumbai,Website,19,58961.58,24256.63,104,29.7,3.5,80,High
+C01979,At Risk,Gold,Pune,Mobile App,9,45623.11,45623.11,103,27.1,3.8,451,High
+C00344,At Risk,Silver,Hyderabad,Website,11,21461.68,13220.69,103,43.3,2.4,210,Medium
+C02561,At Risk,Silver,Hyderabad,In-Store,12,19060.97,14743.49,103,40.1,2.6,185,Medium
+C01723,Cannot Lose Them,Gold,Hyderabad,In-Store,17,53300.64,32327.82,103,26.9,3.8,525,High
+C01534,Cannot Lose Them,Gold,Mumbai,In-Store,25,90033.43,48940.04,103,17.1,6.0,389,High
+C02408,At Risk,Silver,Delhi,Mobile App,9,23510.02,23510.02,102,30.4,3.4,231,Medium
+C02509,At Risk,Silver,Ahmedabad,Mobile App,8,19331.86,19331.86,101,25.0,4.0,190,Medium
+C02705,Cannot Lose Them,Gold,Ahmedabad,In-Store,19,65778.9,33142.58,101,23.8,4.2,149,High
+C02837,Cannot Lose Them,Platinum,Kolkata,In-Store,31,126095.88,79949.95,101,12.1,8.3,747,High
+C00906,At Risk,Silver,Hyderabad,Website,7,16666.47,16666.47,100,27.7,3.6,163,Medium
+C01178,At Risk,Silver,Bengaluru,Mobile App,12,23951.37,10495.12,100,37.8,2.6,233,Medium
+C02155,Cannot Lose Them,Silver,Bengaluru,Mobile App,14,41067.71,17867.44,100,43.2,2.3,405,High
+C02462,Cannot Lose Them,Platinum,Hyderabad,Website,43,138859.36,63848.3,100,13.3,7.5,367,High
+C01053,At Risk,Gold,Bengaluru,In-Store,8,28234.56,28234.56,98,15.3,6.4,279,Medium
+C02670,At Risk,Silver,Hyderabad,In-Store,11,22273.86,19212.7,97,29.1,3.3,217,Medium
+C00446,Cannot Lose Them,Gold,Bengaluru,Website,25,79173.89,44106.09,97,19.3,5.0,279,High
+C02267,Cannot Lose Them,Gold,Kolkata,Mobile App,26,76813.64,45342.52,97,20.8,4.7,256,High
+C00712,At Risk,Silver,Delhi,Website,4,7259.76,7259.76,96,4.7,20.4,71,Low
+C02367,Cannot Lose Them,Gold,Delhi,In-Store,14,43024.27,43024.27,96,14.2,6.8,423,High
+C02446,At Risk,Silver,Hyderabad,In-Store,5,6956.97,6956.97,95,40.3,2.4,66,Low
+C00807,Cannot Lose Them,Gold,Delhi,Mobile App,15,41475.95,32026.52,95,23.1,4.1,407,High
+C02338,Cannot Lose Them,Gold,Ahmedabad,Mobile App,19,60459.05,31724.1,95,29.1,3.3,594,High
+C01526,At Risk,Silver,Bengaluru,In-Store,5,6818.38,6818.38,94,21.8,4.3,65,Low
+C00819,At Risk,Silver,Mumbai,Mobile App,6,12986.01,12986.01,94,44.0,2.1,127,Low
+C01029,At Risk,Silver,Kolkata,Mobile App,8,14375.68,14375.68,94,14.9,6.3,140,Low
+C00352,At Risk,Silver,Delhi,Mobile App,8,22238.38,22238.38,94,30.6,3.1,218,Medium
+C02096,At Risk,Silver,Hyderabad,Mobile App,8,26396.3,24369.12,94,45.7,2.1,260,Medium
+C00145,Cannot Lose Them,Silver,Bengaluru,Mobile App,13,45127.81,18061.67,94,34.9,2.7,445,High
+C01835,At Risk,Silver,Chennai,In-Store,6,23896.1,23896.1,93,9.0,10.3,236,Medium
+C01514,Cannot Lose Them,Gold,Mumbai,Mobile App,28,93170.47,38108.92,93,17.5,5.3,420,High
+C01641,Cannot Lose Them,Platinum,Hyderabad,Mobile App,32,115768.03,60549.82,93,15.2,6.1,643,High
+C01146,Cannot Lose Them,Silver,Hyderabad,Mobile App,14,22785.88,12702.77,92,40.5,2.3,221,Medium
+C01303,Cannot Lose Them,Gold,Mumbai,In-Store,25,73406.39,54906.35,91,18.9,4.8,221,High
+C00245,At Risk,Silver,Bengaluru,In-Store,6,10027.83,10027.83,90,40.6,2.2,97,Low
+C01506,Cannot Lose Them,Silver,Ahmedabad,Mobile App,14,21766.74,15818.03,90,36.7,2.5,209,Medium
+C02787,Cannot Lose Them,Gold,Bengaluru,Mobile App,25,83708.36,56813.27,90,14.9,6.0,326,High
+C00490,At Risk,Silver,Pune,Mobile App,10,17440.57,12905.98,89,43.8,2.0,170,Medium
+C01231,Cannot Lose Them,Gold,Bengaluru,In-Store,18,43249.6,37536.41,89,18.0,4.9,423,High
+C00078,Cannot Lose Them,Gold,Hyderabad,Mobile App,25,89174.14,45712.41,89,22.7,3.9,379,High
+C00480,At Risk,Silver,Hyderabad,In-Store,4,10619.79,10619.79,88,23.7,3.7,103,Low
+C01367,Cannot Lose Them,Gold,Hyderabad,Mobile App,12,34631.31,34631.31,88,17.1,5.1,340,Medium
+C02927,Cannot Lose Them,Gold,Mumbai,Mobile App,12,42014.44,42014.44,88,24.4,3.6,414,High
+C01849,At Risk,Silver,Mumbai,In-Store,7,12770.84,12770.84,87,28.8,3.0,124,Low
+C00901,At Risk,Gold,Pune,Mobile App,9,25628.95,25628.95,87,24.1,3.6,253,Medium
+C00944,Cannot Lose Them,Silver,Chennai,Mobile App,21,54224.61,8893.46,87,25.4,3.4,532,High
+C01886,At Risk,Silver,Pune,In-Store,8,15052.17,15052.17,86,28.6,3.0,147,Medium
+C00381,At Risk,Silver,Bengaluru,In-Store,8,22333.39,22333.39,86,38.6,2.2,219,Medium
+C00379,At Risk,Silver,Ahmedabad,Website,12,15887.3,11538.34,86,34.5,2.5,152,Medium
+C01787,Cannot Lose Them,Gold,Bengaluru,Mobile App,14,33445.64,25635.67,86,27.9,3.1,328,Medium
+C00870,Cannot Lose Them,Gold,Mumbai,Website,17,54407.03,45884.46,86,24.2,3.6,537,High
+C02706,Cannot Lose Them,Gold,Hyderabad,In-Store,21,47251.26,32416.98,86,27.8,3.1,460,High
+C00653,Cannot Lose Them,Platinum,Hyderabad,Mobile App,47,133927.59,78275.01,86,10.9,7.9,319,High
+C00230,Cannot Lose Them,Gold,Ahmedabad,Mobile App,18,53109.51,34681.26,85,22.8,3.7,522,High
+C01936,Cannot Lose Them,Gold,Delhi,Mobile App,27,75272.71,41580.46,85,20.7,4.1,241,High
+C02559,At Risk,Silver,Kolkata,In-Store,6,16358.66,16358.66,84,30.8,2.7,161,Medium
+C01252,Loyal Customers,Gold,Ahmedabad,Mobile App,24,61786.31,35199.68,84,19.3,4.4,607,High
+C02332,Need Attention,Silver,Pune,In-Store,6,13411.8,13411.8,83,21.2,3.9,131,Low
+C02239,Need Attention,Silver,Mumbai,Website,7,15826.36,15826.36,83,30.8,2.7,154,Medium
+C01311,Loyal Customers,Silver,Kolkata,Mobile App,16,42698.56,17801.49,82,33.3,2.5,420,High
+C00312,Loyal Customers,Gold,Mumbai,In-Store,16,46209.15,30302.94,82,28.8,2.8,453,High
+C01124,Need Attention,Silver,Mumbai,Mobile App,5,10121.06,10121.06,81,34.3,2.4,99,Low
+C02117,Need Attention,Silver,Hyderabad,In-Store,8,14512.76,14512.76,81,35.9,2.3,142,Low
+C02109,Loyal Customers,Silver,Hyderabad,Mobile App,19,45932.23,23622.12,81,31.6,2.6,450,High
+C00276,Loyal Customers,Silver,Delhi,Mobile App,19,40735.6,24001.9,80,25.9,3.1,398,High
+C01406,Loyal Customers,Platinum,Pune,Mobile App,32,102122.36,67340.31,80,16.4,4.9,8,High
+C01210,Need Attention,Silver,Chennai,In-Store,10,24134.51,18519.31,78,38.3,2.0,237,Medium
+C00366,Loyal Customers,Gold,Mumbai,Website,19,45058.71,26892.84,78,28.1,2.8,439,High
+C00764,Need Attention,Silver,Chennai,In-Store,7,24032.31,24032.31,77,30.0,2.6,236,Medium
+C02798,Need Attention,Silver,Hyderabad,In-Store,9,17233.39,17233.39,77,26.8,2.9,168,Medium
+C00550,Loyal Customers,Silver,Mumbai,Mobile App,13,23644.4,17880.81,77,31.2,2.5,229,Medium
+C00010,Need Attention,Silver,Pune,Mobile App,10,24466.33,22270.07,76,32.6,2.3,239,Medium
+C00538,Loyal Customers,Gold,Bengaluru,In-Store,18,62606.36,47749.04,76,22.0,3.5,620,High
+C02073,Loyal Customers,Silver,Ahmedabad,Website,21,47568.31,24755.19,76,23.9,3.2,465,High
+C02781,Need Attention,Silver,Hyderabad,In-Store,4,11690.97,11690.97,75,24.7,3.0,114,Low
+C01734,Need Attention,Silver,Ahmedabad,Website,5,13522.13,13522.13,75,17.8,4.2,133,Low
+C00218,Need Attention,Gold,Mumbai,Website,11,32222.5,32222.5,75,18.7,4.0,318,Medium
+C02645,Loyal Customers,Gold,Mumbai,Website,14,48250.18,30045.19,75,28.5,2.6,474,High
+C01141,Need Attention,Silver,Bengaluru,Mobile App,5,7920.06,7920.06,74,15.8,4.7,77,Low
+C00062,Need Attention,Silver,Pune,Mobile App,9,14784.99,14784.99,74,24.4,3.0,144,Low
+C02158,Loyal Customers,Silver,Kolkata,Mobile App,13,27054.5,22016.47,73,31.8,2.3,262,Medium
+C00919,Loyal Customers,Gold,Hyderabad,Mobile App,15,30868.74,26270.91,73,23.7,3.1,301,Medium
+C01295,Loyal Customers,Silver,Chennai,In-Store,16,42438.73,23197.96,73,36.1,2.0,417,High
+C01479,Loyal Customers,Gold,Mumbai,Mobile App,17,33924.2,30203.68,73,23.9,3.1,331,Medium
+C00987,Loyal Customers,Gold,Pune,In-Store,21,55765.37,29537.95,73,27.5,2.7,547,High
+C02877,Loyal Customers,Platinum,Chennai,Mobile App,31,95741.27,63335.84,73,17.4,4.2,442,High
+C02072,Need Attention,Silver,Ahmedabad,Mobile App,11,24751.99,24751.99,72,22.9,3.1,243,Medium
+C01572,Need Attention,Silver,Mumbai,In-Store,5,11729.8,11729.8,71,23.8,3.0,114,Low
+C01171,Need Attention,Gold,Hyderabad,Website,10,27553.37,25744.06,71,32.8,2.2,270,Medium
+C01070,Loyal Customers,Silver,Mumbai,Mobile App,15,29769.63,14929.9,71,32.8,2.2,290,Medium
+C00760,Loyal Customers,Gold,Ahmedabad,Mobile App,16,32990.73,32990.73,70,16.1,4.3,321,Medium
+C02747,Loyal Customers,Gold,Delhi,Mobile App,16,50405.99,44157.03,70,22.4,3.1,496,High
+C00874,Loyal Customers,Gold,Hyderabad,Mobile App,19,43125.36,26353.14,70,24.8,2.8,422,High
+C00727,Loyal Customers,Gold,Delhi,In-Store,13,29392.92,29392.92,69,24.1,2.9,289,Medium
+C02294,Loyal Customers,Gold,Bengaluru,In-Store,16,44939.22,31287.08,69,25.2,2.7,441,High
+C02601,Need Attention,Silver,Mumbai,Mobile App,8,10628.94,10628.94,68,31.6,2.2,101,Low
+C02416,Need Attention,Silver,Mumbai,Mobile App,5,8142.58,8142.58,67,13.0,5.2,79,Low
+C02002,Loyal Customers,Gold,Hyderabad,Mobile App,16,39070.61,39070.61,67,18.4,3.6,383,Medium
+C02335,Loyal Customers,Gold,Chennai,In-Store,23,57897.8,25857.6,67,26.4,2.5,567,High
+C02957,Loyal Customers,Platinum,Bengaluru,In-Store,34,90483.48,64603.18,67,12.8,5.2,389,High
+C02081,Need Attention,Gold,Kolkata,Mobile App,10,27056.2,27056.2,66,26.2,2.5,266,Medium
+C02360,Loyal Customers,Gold,Chennai,Mobile App,19,60921.67,51431.16,66,23.7,2.8,599,High
+C00335,Loyal Customers,Gold,Pune,Mobile App,20,50199.82,44555.8,66,17.7,3.7,491,High
+C02852,Need Attention,Silver,Delhi,Website,7,16653.1,16653.1,65,22.5,2.9,163,Medium
+C00039,Loyal Customers,Gold,Mumbai,Mobile App,22,58789.88,43184.21,65,18.5,3.5,578,High
+C00985,Loyal Customers,Gold,Bengaluru,Mobile App,33,81105.3,55847.34,65,15.0,4.3,296,High
+C01460,Need Attention,Silver,Pune,Mobile App,8,18230.27,18230.27,64,27.4,2.3,178,Medium
+C01173,Need Attention,Silver,Ahmedabad,In-Store,10,24284.01,24284.01,62,27.3,2.3,239,Medium
+C00569,Loyal Customers,Silver,Mumbai,In-Store,18,33992.49,15882.41,62,29.1,2.1,331,Medium
+C01255,Loyal Customers,Platinum,Kolkata,Mobile App,31,79641.83,70624.61,62,13.4,4.6,281,High
+C02046,Loyal Customers,Platinum,Chennai,Website,41,147400.04,109273.08,62,9.7,6.4,455,High
+C02867,Need Attention,Silver,Delhi,In-Store,5,10533.0,10533.0,61,11.0,5.5,103,Low
+C01006,Loyal Customers,Gold,Mumbai,In-Store,14,34956.07,31972.08,61,26.7,2.3,344,Medium
+C02716,Loyal Customers,Gold,Mumbai,In-Store,20,39734.36,36194.18,61,20.4,3.0,388,Medium
+C01858,Loyal Customers,Platinum,Hyderabad,In-Store,25,70812.24,68222.75,60,12.9,4.7,196,High
+C00525,Loyal Customers,Gold,Pune,In-Store,27,58159.72,42196.93,59,15.5,3.8,70,High
+C02099,Loyal Customers,Gold,Pune,Website,21,54305.88,42344.83,58,17.9,3.2,32,High
+C00680,Loyal Customers,Platinum,Hyderabad,Mobile App,24,75263.86,62671.97,58,16.7,3.5,241,High
+C02009,Loyal Customers,Gold,Kolkata,In-Store,15,45084.85,45084.85,57,21.7,2.6,442,High
+C00225,Loyal Customers,Gold,Delhi,Mobile App,17,35981.57,35981.57,57,15.8,3.6,350,Medium
+C02890,Loyal Customers,Platinum,Kolkata,Mobile App,25,75108.1,68796.56,57,18.7,3.0,240,High
+C00578,Need Attention,Silver,Bengaluru,In-Store,4,6348.12,6348.12,56,13.3,4.2,61,Low
+C02663,Need Attention,Silver,Delhi,Mobile App,5,12406.28,12406.28,56,18.8,3.0,122,Low
+C01047,Loyal Customers,Gold,Chennai,In-Store,22,73240.33,56896.58,56,18.8,3.0,220,High
+C01248,Loyal Customers,Platinum,Hyderabad,Mobile App,24,76145.84,76145.84,56,13.4,4.2,750,High
+C02606,Loyal Customers,Gold,Mumbai,Website,13,56862.12,56862.12,55,10.0,5.5,561,High
+C02735,Loyal Customers,Gold,Bengaluru,Mobile App,15,52313.8,52313.8,55,20.0,2.8,517,High
+C01063,Loyal Customers,Platinum,Hyderabad,Mobile App,26,82134.12,64972.19,55,16.5,3.3,308,High
+C02062,Loyal Customers,Platinum,Hyderabad,Mobile App,38,109863.83,73164.04,55,15.1,3.6,79,High
+C01080,Need Attention,Silver,Pune,In-Store,4,7491.98,7491.98,54,26.0,2.1,73,Low
+C02515,Need Attention,Silver,Hyderabad,Mobile App,7,16567.05,16567.05,54,21.0,2.6,163,Medium
+C02159,Need Attention,Silver,Mumbai,Mobile App,8,11615.19,11615.19,54,22.1,2.4,112,Low
+C01861,Need Attention,Silver,Pune,Website,8,17705.02,17705.02,54,26.6,2.0,174,Medium
+C02779,Need Attention,Gold,Delhi,In-Store,12,32836.46,32836.46,54,14.4,3.8,322,Medium
+C00975,Loyal Customers,Silver,Kolkata,In-Store,20,35454.16,22510.6,54,23.9,2.3,344,Medium
+C01608,Loyal Customers,Platinum,Mumbai,Website,26,75183.77,75183.77,54,10.2,5.3,239,High
+C01182,Loyal Customers,Gold,Delhi,In-Store,28,54646.67,32717.51,54,15.6,3.5,532,High
+C00091,Loyal Customers,Gold,Chennai,In-Store,27,82391.58,28076.75,53,22.5,2.4,310,High
+C01868,Need Attention,Gold,Chennai,In-Store,11,45105.1,45105.1,52,8.9,5.8,447,High
+C00103,Need Attention,Silver,Hyderabad,Mobile App,12,23718.45,23718.45,52,19.7,2.6,232,Medium
+C01154,Loyal Customers,Platinum,Hyderabad,Mobile App,17,66543.67,66543.67,52,17.0,3.1,158,High
+C00269,Loyal Customers,Gold,Pune,Website,16,50422.64,50422.64,51,17.1,3.0,496,High
+C02986,Loyal Customers,Platinum,Mumbai,Website,34,100268.16,74419.9,51,17.6,2.9,485,High
+C02266,Need Attention,Silver,Delhi,Website,6,11368.62,11368.62,50,13.4,3.7,110,Low
+C00199,Loyal Customers,Gold,Delhi,Website,17,47331.06,34769.64,50,24.6,2.0,464,High
+C01847,Loyal Customers,Gold,Mumbai,Mobile App,20,44969.41,34133.07,50,23.8,2.1,441,High
+C02827,Loyal Customers,Gold,Mumbai,Mobile App,22,65225.79,33141.87,50,24.3,2.1,640,High
+C02953,Loyal Customers,Gold,Chennai,In-Store,27,61605.12,42554.03,50,15.6,3.2,103,High
+C02588,Need Attention,Gold,Mumbai,In-Store,11,29794.7,29794.7,49,20.0,2.5,293,Medium
+C01831,Loyal Customers,Gold,Kolkata,Website,13,25149.39,25149.39,49,23.3,2.1,244,Medium
+C00407,Loyal Customers,Platinum,Hyderabad,In-Store,24,62505.75,62505.75,49,8.2,6.0,615,High
+C02712,Loyal Customers,Platinum,Hyderabad,In-Store,27,89984.1,74173.8,49,17.1,2.9,885,High
+C00510,Need Attention,Gold,Chennai,Mobile App,12,29354.66,29354.66,48,13.8,3.5,288,Medium
+C02174,Loyal Customers,Gold,Mumbai,Mobile App,15,44552.11,44552.11,48,22.0,2.2,438,High
+C02017,Need Attention,Silver,Hyderabad,Mobile App,5,15195.9,15195.9,46,4.0,11.5,149,Medium
+C00243,Need Attention,Silver,Kolkata,Mobile App,8,16538.15,16538.15,46,12.9,3.6,162,Medium
+C01179,Loyal Customers,Gold,Delhi,Mobile App,20,41811.86,38159.2,46,18.2,2.5,408,High
+C02120,Loyal Customers,Gold,Pune,Mobile App,29,78490.18,50304.31,46,15.8,2.9,268,High
+C01093,Loyal Customers,Platinum,Bengaluru,In-Store,34,92347.13,61885.49,46,17.1,2.7,407,High

@@ -1,0 +1,3 @@
+member_type,customers,avg_orders,avg_lifetime_spend,avg_recency_days,pct_active_90d
+Never redeemed,2249,7.5,18845.0,161.0,55.6
+Redeemed at least once,637,38.1,127761.0,40.0,83.7
